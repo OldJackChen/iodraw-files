@@ -50,7 +50,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="zPwiqtJZ4ewkidy6J9Ez-11" value="(车厢清洗)&#xa;&lt;费用多少？&gt;&#xa;" style="curved=0;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.88;entryY=1;rounded=0;fontSize=14;spacingTop=1;spacingBottom=1;" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-4" target="zPwiqtJZ4ewkidy6J9Ez-1" edge="1">
-          <mxGeometry x="-0.0326" y="39" relative="1" as="geometry">
+          <mxGeometry x="-0.0305" y="24" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="791" y="203" />
               <mxPoint x="250" y="203" />
