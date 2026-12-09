@@ -26,7 +26,7 @@
             </Array>
           </mxGeometry>
         </mxCell>
-        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-7" value="铝矾土&#xa;15元/吨" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-2" target="zPwiqtJZ4ewkidy6J9Ez-3" edge="1">
+        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-7" value="铝矾土&#xa;15元/吨" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;fontSize=14;" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-2" target="zPwiqtJZ4ewkidy6J9Ez-3" edge="1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points" />
           </mxGeometry>
