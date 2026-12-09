@@ -48,7 +48,7 @@
             <Array as="points" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-11" value="车厢清洗" style="curved=0;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.88;entryY=1;rounded=0;" edge="1" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-4" target="zPwiqtJZ4ewkidy6J9Ez-1">
+        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-11" value="(车厢清洗)&#xa;&lt;费用？&gt;&#xa;" style="curved=0;startArrow=none;endArrow=block;exitX=0;exitY=1;entryX=0.88;entryY=1;rounded=0;" edge="1" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-4" target="zPwiqtJZ4ewkidy6J9Ez-1">
           <mxGeometry relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="791" y="203" />
