@@ -16,14 +16,15 @@
         <mxCell id="zPwiqtJZ4ewkidy6J9Ez-4" value="新疆准格尔东站&#xa;（火神公司）" style="whiteSpace=wrap;strokeWidth=2;fillColor=#f8cecc;strokeColor=#b85450;fontSize=15;rounded=1;" parent="1" vertex="1">
           <mxGeometry x="858" y="110" width="112" height="67" as="geometry" />
         </mxCell>
-        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-5" value="山西介休站" style="whiteSpace=wrap;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=15;" parent="1" vertex="1">
+        <mxCell id="zPwiqtJZ4ewkidy6J9Ez-5" value="山西介休站" style="whiteSpace=wrap;strokeWidth=2;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=15;rounded=1;glass=0;" parent="1" vertex="1">
           <mxGeometry x="480" y="119" width="80" height="49" as="geometry" />
         </mxCell>
         <mxCell id="zPwiqtJZ4ewkidy6J9Ez-6" value="煤&#xa;35-40元/吨" style="curved=0;startArrow=none;endArrow=block;exitX=0.73;exitY=0;entryX=0;entryY=0.5;rounded=0;fontSize=14;" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-1" target="zPwiqtJZ4ewkidy6J9Ez-2" edge="1">
-          <mxGeometry relative="1" as="geometry">
+          <mxGeometry x="0.0613" y="-15" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="243" y="45" />
             </Array>
+            <mxPoint as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="zPwiqtJZ4ewkidy6J9Ez-7" value="铝矾土&#xa;15元/吨" style="curved=0;startArrow=none;endArrow=block;exitX=1;exitY=0.5;entryX=0;entryY=0.5;rounded=0;fontSize=14;" parent="1" source="zPwiqtJZ4ewkidy6J9Ez-2" target="zPwiqtJZ4ewkidy6J9Ez-3" edge="1">
